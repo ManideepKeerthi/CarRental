@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="carrental-ui/carrental-ui.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="CarRental.Api/CarRental.Api.csproj" />
+  <Project Path="CarRental.Tests/CarRental.Tests.csproj" />
+</Solution>
